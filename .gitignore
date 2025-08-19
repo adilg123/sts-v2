@@ -1,0 +1,11 @@
+# .gitignore
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+.cache/
+coverage/
+.vscode/
+.idea/
+*.log
